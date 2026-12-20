@@ -27,6 +27,7 @@
 - [x] Einheitliches Farbschema (Dunkelgrün, Gold, Creme) auf allen Seiten
 - [x] Echtes Logo-Bild (`wu-vita-logo.png`, zugeschnitten aus der Vorlage) ersetzt den Text-/Platzhalter-Schriftzug oben links im Header auf allen 7 Seiten
 - [x] Schwarzer Hintergrund im Logo entfernt: transparent + Text in Marken-Gold eingefärbt, passt sich jedem Seitenhintergrund an
+- [x] Veraltetes Base64-Logo im Footer der Startseite (~320 KB tote Daten) gegen das neue Logo-Bild ersetzt – Header & Footer jetzt konsistent
 
 ### Sprache (DE / EN)
 - [x] Sprachumschalter auf allen Seiten, Auswahl im localStorage gespeichert
