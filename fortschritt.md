@@ -95,4 +95,4 @@
 ### Launch
 - [ ] SEO: Meta-Descriptions und OG-Tags für alle Seiten ergänzen
 - [ ] Domain & Hosting einrichten
-- [ ] Git-Commits: aktuelle Änderungen pushen
+- [x] Git-Commits: aktuelle Änderungen gepusht
